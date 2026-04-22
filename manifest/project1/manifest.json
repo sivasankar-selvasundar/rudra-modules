@@ -1,4 +1,6 @@
-[
+{
+    "version": 1,
+    "remotes": [
     {
         "id": "sub-section",
         "nodeUrl": "https://sivasankar-selvasundar.github.io/rudra-modules/modules/sub-section/server.js",
@@ -6,4 +8,4 @@
         "css": "https://sivasankar-selvasundar.github.io/rudra-modules/modules/sub-section/browser.css",
         "timeoutMs": 5000
     }
-]
+]}
