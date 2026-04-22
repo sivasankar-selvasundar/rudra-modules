@@ -1,3 +1,9 @@
-{
-    "test": "Hi"
-}
+[
+    {
+        "id": "sub-section",
+        "nodeUrl": "https://sivasankar-selvasundar.github.io/rudra-modules/modules/sub-section/server.js",
+        "browserUrl": "https://sivasankar-selvasundar.github.io/rudra-modules/modules/sub-section/browser.js",
+        "css": "https://sivasankar-selvasundar.github.io/rudra-modules/modules/sub-section/browser.css",
+        "timeoutMs": 5000
+    }
+]
